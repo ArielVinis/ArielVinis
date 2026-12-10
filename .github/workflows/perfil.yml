@@ -27,7 +27,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br
+          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&locale=pt-br
           path: dist/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
