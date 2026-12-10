@@ -1,76 +1,91 @@
-<div align="center">
-
-## Hi there! Welcome! 👋
-### My name is Ariel França!
-
-<img width="4950" height="1238" alt="Professional Profile" src="https://github.com/user-attachments/assets/3b82797f-8afc-4d65-994b-bedc41d37a6a" />
-
-### I'm a FullStack Developer
-Tenho facilidade em aprender, me adaptar a diferentes contextos e colaborar com times, além de uma visão voltada não apenas para código, mas para a construção de soluções que realmente façam sentido para o usuário e para o negócio. 💻
-
-</div>
-
-<div>
-  💜 &nbsp; Buscando colaborar com projetos Fullstack utilizando Java, Typescript, React, Python, automações e Inteligência Artificial
-  <br/> 💻 &nbsp; Minhas stacks: Java & Spring | Python | Node | Typescript | React
-  <br/> 📖 &nbsp; Sempre estudando sobre soluções e escalabilidade de sistemas.
-  <br/> 📚 &nbsp; Formado em Análise e Desenvolvimento de Sistemas: 06/2026
-  <br/> 💬 &nbsp; Sobre mim: Gosto de tecnologias, games, academia, livros, animes e cafeterias
-  <br/> 🤝🏻 &nbsp; Conecte-se comigo
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:1e3a8a&height=200&section=header&text=Ariel%20Fran%C3%A7a&fontSize=52&fontColor=fafafa&fontAlignY=35&desc=Desenvolvedor%20Full%20Stack%20%C2%B7%20foco%20em%20back-end&descSize=18&descAlignY=56&animation=twinkling" alt="Ariel França - Desenvolvedor Full Stack" />
 
 <div align="center">
-  
-###
 
-<a href="https://www.linkedin.com/in/arielvinis" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://www.instagram.com/ariel_vinis" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://www.twitch.tv/arielvinis" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch"></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=FAFAFA&center=true&vCenter=true&width=640&lines=Ol%C3%A1%2C+eu+sou+o+Ariel+%F0%9F%91%8B;Desenvolvedor+Full+Stack;Foco+em+back-end;Java+%C2%B7+Spring+%C2%B7+Node+%C2%B7+React;APIs%2C+SaaS+multi-tenant%2C+CRM+e+IA" alt="Olá, eu sou o Ariel" />
 
-##
-
-### 🛠️ Tech Stack's
-
-<div style="display: inline_block">
-  
-  <img align="center" alt="Git" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
-  <img align="center" alt="Java" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
-  <img align="center" alt="Spring" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg">
-  <img align="center" alt="Typescript" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
-  <img align="center" alt="React" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
-  <img align="center" alt="Python" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
-  <img align="center" alt="Ruby" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg">
-  <img align="center" alt="Rails" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rails/rails-original-wordmark.svg">
-  <img align="center" alt="PostgreSQL" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
-  <img align="center" alt="MongoDB" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg">
+<a href="https://ariel.francetech.com.br"><img src="https://img.shields.io/badge/Portf%C3%B3lio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" /></a>
+<a href="https://linkedin.com/in/arielvinis"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/ariel_vinis"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="mailto:france.dev@outlook.com"><img src="https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail" /></a>
 
 </div>
 
-#
+<table>
+  <tr>
+    <td width="55%" valign="top">
 
-### Certifications
+### Sobre mim
 
-<div style="display: inline_block">
+Projeto e construo **APIs e sistemas do banco à interface**: SaaS multi-tenant, CRM e IA.
+
+- 💼 Software Engineer na **Roxo** (Node.js, TypeScript, Redis, AWS)
+- 📍 Florianópolis / SC
+- 🎓 Análise e Desenvolvimento de Sistemas, Anhanguera (2026)
+- 🌎 Inglês e espanhol avançados
+- 🧩 Clean Code, SOLID e DDD
+- 💬 Fora do código: games, academia, livros, animes e cafeterias
+
+</td>
+<td width="45%" valign="top" align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/ArielVinis/ArielVinis/output/stats.svg" alt="GitHub stats" />
+<img width="100%" src="https://streak-stats.demolab.com/?user=ArielVinis&theme=tokyonight&hide_border=true&locale=pt_BR" alt="GitHub streak" />
+
+  </td>
+  </tr>
+</table>
+
+<h3 align="center">Projetos em destaque</h3>
+
+| Projeto                                                      | O que é                                                                                | Stack                                    |
+| ------------------------------------------------------------ | -------------------------------------------------------------------------------------- | ---------------------------------------- |
+| **Roxo**                                                     | APIs e backend para empresa americana de tradução de documentos, com CRM e IA          | Node.js, TypeScript, Astro, Redis, AWS   |
+| **[Movi Clínicas](https://movi-clinicas.francetech.com.br)** | SaaS multi-tenant para clínicas: agenda, prontuário, financeiro e billing, em produção | Next.js, Prisma, PostgreSQL, Stripe      |
+| **MasterSys**                                                | API de pagamentos e planos desenvolvida e vendida para escolas de luta                 | Spring Boot 3, JPA, OpenAPI, JUnit       |
+| **LIA · AG TaxTech**                                         | Ferramentas internas: qualificação de ~22 mil CNPJs/mês e integração HubSpot           | React, Next.js, webhooks, auth Microsoft |
+| **Maffezzolli**                                              | Antecipação de FGTS integrada a bancos parceiros, ~500 clientes/dia                    | Rails, Next.js, APIs REST                |
+
+<h3 align="center">Stack</h3>
+
+<div align="center">
+<table>
+  <tr>
+    <td><b>Back-end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,spring,nodejs,nestjs,ts,py,fastapi,django" alt="Back-end" /></td>
+  </tr>
+  <tr>
+    <td><b>Front-end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,astro,tailwind" alt="Front-end" /></td>
+  </tr>
+  <tr>
+    <td><b>Dados e cloud</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma,rabbitmq,aws,docker" alt="Dados e cloud" /></td>
+  </tr>
+  <tr>
+    <td><b>Ferramentas</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,githubactions,vitest,vscode" alt="Ferramentas" /></td>
+  </tr>
+</table>
+</div>
+
+<h3 align="center">Certificações</h3>
+
+<p align="center">
+  <a href="https://hermes.dio.me/certificates/EHCHP1MZ.pdf" target="_blank">
+    <img src="https://assets.dio.me/nX_0wQXalfBYshJ6S9Cb3rMvLCMYtcG9Y7sg-vZIJTk/f:webp/q:80/w:480/L3RyYWNrcy9iYWRnZS8wZDZjNzZlNy1hYjhkLTQ5NTktYjAxNS0yNDhhYmRlMjMyZGMucG5n" height="105" alt="Bootcamp Itaú - Java com Inteligência Artificial (DIO)" />
+  </a>
   <a href="https://hermes.dio.me/certificates/TL8OZJHW.pdf" target="_blank">
-  <img src="https://assets.dio.me/As8myBYsfwAqBuWvNCCNP93osO5YM6i9xVRjhd5et28/f:webp/h:413/q:80/w:413/L3JhbmtpbmcvYjAzMzliMjgtNzJjNy00ZWE4LTkxYzctNWE0Y2I4NTA5ZGFlLnBuZw" height="105"/>
-</a>
-</div>
+    <img src="https://assets.dio.me/As8myBYsfwAqBuWvNCCNP93osO5YM6i9xVRjhd5et28/f:webp/h:413/q:80/w:413/L3JhbmtpbmcvYjAzMzliMjgtNzJjNy00ZWE4LTkxYzctNWE0Y2I4NTA5ZGFlLnBuZw" height="105" alt="Bootcamp GFT Start #7 (DIO)" />
+  </a>
+</p>
 
-#
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArielVinis/ArielVinis/output/bomberman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArielVinis/ArielVinis/output/bomberman-contribution-graph.svg">
+    <img alt="Bomberman explodindo o gráfico de contribuições" src="https://raw.githubusercontent.com/ArielVinis/ArielVinis/output/bomberman-contribution-graph.svg">
+  </picture>
+</p>
 
-<div>
-  <section>
-    <h3>Github stats:</h3>
-
-  [![](https://github-readme-stats.vercel.app/api?username=ArielVinis&show_icons=true&theme=tokyonight&hide_border=true&locale=en)](https://github.com/ArielVinis)
-  [![](https://github-readme-streak-stats.herokuapp.com/?user=ArielVinis&theme=material-palenight)](https://github.com/ArielVinis)
-  
-  </section>
-</div>
-
-
-<!--
- <div align="center">
-  <img src="https://github.com/ArielVinis/ArielVinis/blob/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
- </div>
--->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:172554&height=110&section=footer" alt="" />
