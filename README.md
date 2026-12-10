@@ -30,7 +30,7 @@ Projeto e construo **APIs e sistemas do banco à interface**: SaaS multi-tenant,
 <td width="45%" valign="top" align="center">
 
 <img width="100%" src="https://raw.githubusercontent.com/ArielVinis/ArielVinis/output/stats.svg" alt="GitHub stats" />
-<img width="100%" src="https://streak-stats.demolab.com/?user=ArielVinis&hide_border=true&locale=pt_BR&background=135,172554,1e3a8a&ring=93C5FD&fire=93C5FD&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=93C5FD&sideLabels=DBEAFE&dates=BFDBFE&stroke=3B5BA5" alt="GitHub streak" />
+<img width="100%" src="https://streak-stats.demolab.com/?user=ArielVinis&hide_border=true&locale=pt_BR&background=1A1B27&ring=93C5FD&fire=93C5FD&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=93C5FD&sideLabels=DBEAFE&dates=BFDBFE&stroke=3B5BA5" alt="GitHub streak" />
 
   </td>
   </tr>
